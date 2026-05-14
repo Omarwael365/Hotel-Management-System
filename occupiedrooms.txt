@@ -1,0 +1,2 @@
+Occupies rooms:
+room: 100   level: 10   package: breakfast only   Roomtype: Suite   Occupied by: ahmed adel (ID: 1)   On Business
